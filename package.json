@@ -1,0 +1,44 @@
+{
+  "bin": {
+    "id-gelar": "bin/cli.js"
+  },
+  "description": "Mesin nama & gelar Indonesia: parse Prof./Dr./H./S.T./M.T., validasi urutan gelar, format sertifikat/undangan/sapaan, dedupe ejaan lama. Zero dependency.",
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": {
+      "import": "./index.mjs",
+      "require": "./index.js",
+      "types": "./index.d.ts"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.mjs",
+    "index.d.ts",
+    "bin/cli.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "indonesia",
+    "gelar",
+    "nama",
+    "sertifikat",
+    "undangan",
+    "parser"
+  ],
+  "license": "MIT",
+  "main": "index.js",
+  "name": "id-gelar",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/junanda24/daily-id-gelar"
+  },
+  "scripts": {
+    "test": "node --test test/test.js"
+  },
+  "types": "index.d.ts",
+  "version": "1.0.0"
+}
